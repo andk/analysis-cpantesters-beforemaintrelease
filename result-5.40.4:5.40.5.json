@@ -1,12 +1,12 @@
 {
    "!ALL":{
-      "5.40.5":25448,
-      "datetime":"2026-12-04T13:05:28",
+      "5.40.5":25466,
+      "datetime":"2026-12-04T19:05:30",
       "perls":[
          "5.40.4",
          "5.40.5"
       ],
-      "totalrcdists":8152
+      "totalrcdists":8154
    },
    "!CAND":{
       "ASPEER-MakeMaker-Markdown-Pod":{
@@ -968,11 +968,11 @@
       "File-Util-SecureDir":{
          "v0.1.0":{
             "5.40.4":{
-               "pass":5
+               "pass":7
             },
             "5.40.5":{
                "fail":1,
-               "pass":5
+               "pass":6
             }
          }
       },
