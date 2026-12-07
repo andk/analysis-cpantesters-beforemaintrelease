@@ -1,12 +1,12 @@
 {
    "!ALL":{
-      "5.40.5":26068,
-      "datetime":"2026-12-07T13:05:49",
+      "5.40.5":26086,
+      "datetime":"2026-12-07T19:05:39",
       "perls":[
          "5.40.4",
          "5.40.5"
       ],
-      "totalrcdists":8311
+      "totalrcdists":8313
    },
    "!CAND":{
       "ASPEER-MakeMaker-Markdown-Pod":{
@@ -419,7 +419,7 @@
       "Astro-SpaceTrack":{
          "0.184_01":{
             "5.40.4":{
-               "pass":1
+               "pass":2
             },
             "5.40.5":{
                "fail":1,
