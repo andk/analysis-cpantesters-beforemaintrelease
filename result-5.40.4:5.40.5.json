@@ -1,12 +1,12 @@
 {
    "!ALL":{
-      "5.40.5":26456,
-      "datetime":"2026-12-09T19:05:46",
+      "5.40.5":26505,
+      "datetime":"2026-12-10T01:05:30",
       "perls":[
          "5.40.4",
          "5.40.5"
       ],
-      "totalrcdists":8419
+      "totalrcdists":8431
    },
    "!CAND":{
       "ASPEER-MakeMaker-Markdown-Pod":{
@@ -2416,7 +2416,7 @@
       "SPVM-Getopt-Long":{
          "0.004":{
             "5.40.4":{
-               "fail":1,
+               "fail":2,
                "pass":1
             },
             "5.40.5":{
