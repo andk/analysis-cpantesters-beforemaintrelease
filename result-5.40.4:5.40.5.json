@@ -1,12 +1,12 @@
 {
    "!ALL":{
-      "5.40.5":26623,
-      "datetime":"2026-12-10T13:05:27",
+      "5.40.5":26644,
+      "datetime":"2026-12-10T19:07:11",
       "perls":[
          "5.40.4",
          "5.40.5"
       ],
-      "totalrcdists":8471
+      "totalrcdists":8473
    },
    "!CAND":{
       "ASPEER-MakeMaker-Markdown-Pod":{
