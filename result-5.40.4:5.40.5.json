@@ -1,12 +1,12 @@
 {
    "!ALL":{
-      "5.40.5":29292,
-      "datetime":"2026-12-16T13:06:35",
+      "5.40.5":29384,
+      "datetime":"2026-12-16T19:06:37",
       "perls":[
          "5.40.4",
          "5.40.5"
       ],
-      "totalrcdists":9594
+      "totalrcdists":9603
    },
    "!CAND":{
       "ASPEER-MakeMaker-Markdown-Pod":{
@@ -1907,6 +1907,13 @@
                "fail":1,
                "pass":1
             }
+         },
+         "0.1400":{
+            "5.40.4":{},
+            "5.40.5":{
+               "fail":1,
+               "pass":1
+            }
          }
       },
       "MIME-tools":{
@@ -2039,6 +2046,37 @@
          }
       },
       "Math-RiceMath-Dimensional":{
+         "v0.1.1":{
+            "5.40.4":{},
+            "5.40.5":{
+               "fail":1,
+               "pass":2
+            }
+         }
+      },
+      "Math-RiceMath-FiniteMath":{
+         "v0.1.1":{
+            "5.40.4":{
+               "fail":1
+            },
+            "5.40.5":{
+               "fail":2,
+               "pass":1
+            }
+         }
+      },
+      "Math-RiceMath-Gum":{
+         "v0.1.1":{
+            "5.40.4":{
+               "fail":1
+            },
+            "5.40.5":{
+               "fail":1,
+               "pass":1
+            }
+         }
+      },
+      "Math-RiceMath-Uncertain":{
          "v0.1.1":{
             "5.40.4":{},
             "5.40.5":{
