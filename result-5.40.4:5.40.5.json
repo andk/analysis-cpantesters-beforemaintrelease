@@ -1,12 +1,12 @@
 {
    "!ALL":{
-      "5.40.5":29710,
-      "datetime":"2026-12-18T01:06:51",
+      "5.40.5":29790,
+      "datetime":"2026-12-18T07:06:56",
       "perls":[
          "5.40.4",
          "5.40.5"
       ],
-      "totalrcdists":9739
+      "totalrcdists":9747
    },
    "!CAND":{
       "ASPEER-MakeMaker-Markdown-Pod":{
@@ -2064,6 +2064,15 @@
             },
             "5.40.5":{
                "fail":2
+            }
+         }
+      },
+      "Math-RiceMath-Algebras":{
+         "v0.1.2":{
+            "5.40.4":{},
+            "5.40.5":{
+               "fail":1,
+               "pass":1
             }
          }
       },
