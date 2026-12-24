@@ -1,12 +1,12 @@
 {
    "!ALL":{
-      "5.40.5":30832,
-      "datetime":"2026-12-24T01:08:00",
+      "5.40.5":30842,
+      "datetime":"2026-12-24T07:09:12",
       "perls":[
          "5.40.4",
          "5.40.5"
       ],
-      "totalrcdists":10074
+      "totalrcdists":10079
    },
    "!CAND":{
       "ASPEER-MakeMaker-Markdown-Pod":{
@@ -852,6 +852,17 @@
             "5.40.5":{
                "fail":1,
                "pass":2
+            }
+         }
+      },
+      "DBIx-Class-MassAssignable":{
+         "0.03":{
+            "5.40.4":{
+               "fail":1,
+               "pass":1
+            },
+            "5.40.5":{
+               "fail":1
             }
          }
       },
